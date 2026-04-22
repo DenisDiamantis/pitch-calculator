@@ -1,0 +1,5 @@
+# Ignore the dependencies folder
+node_modules/
+
+# You should also ignore your environment variables file if you create one locally
+.env
